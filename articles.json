@@ -1,0 +1,77 @@
+[
+  {
+    "id": "wifi-limited",
+    "title": "Wi-Fi connected but no internet",
+    "area": "Networking",
+    "summary": "Separate a local adapter problem from an outage affecting everyone.",
+    "tags": ["wireless", "wifi", "network", "dns", "limited connectivity", "offline"],
+    "steps": [
+      "Confirm the device is on the expected wireless network. Note the exact connection status and whether other apps are affected.",
+      "Ask whether a second approved device can reach the same service on that network. If both fail, check the organization's service status rather than resetting a workstation.",
+      "Open Command Prompt and run ipconfig to view the adapter's address and default gateway. Record whether expected values exist; do not post addresses publicly.",
+      "Try an approved known-good site. If only one app or site fails, note that distinction in the ticket."
+    ],
+    "escalate": "Several devices are affected, the network is managed by your employer, or the expected address or gateway is missing.",
+    "references": ["https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"]
+  },
+  {
+    "id": "printer-queue",
+    "title": "Printer is offline or a print job is stuck in queue",
+    "area": "Printing",
+    "summary": "Check reachability and queue scope without clearing coworkers' jobs.",
+    "tags": ["spooler", "printer", "offline", "printing", "queue", "job stuck"],
+    "steps": [
+      "Record the printer name, connection type, and displayed error.",
+      "In Settings, open Bluetooth & devices, then Printers & scanners. Choose the printer and open its print queue.",
+      "Check whether errors affect one document or the whole queue. Cancel only your own job if you can safely resubmit it.",
+      "Verify the printer is powered on and follow approved instructions for a test page. Do not restart a shared service without authorization."
+    ],
+    "escalate": "A shared printer is affected, other users' jobs are blocked, or printing still fails after reselection and a test page.",
+    "references": ["https://support.microsoft.com/en-us/windows/hardware/printer/fix-print-job-stuck-in-queue-errors-in-windows"]
+  },
+  {
+    "id": "low-storage",
+    "title": "Low disk space on the Windows system drive",
+    "area": "Storage",
+    "summary": "Identify what's using disk space before proposing cleanup.",
+    "tags": ["disk full", "storage", "GB", "temporary files", "C drive"],
+    "steps": [
+      "Open Settings, then System and Storage. Record the free space and the largest categories.",
+      "Check whether a work folder is synchronized or managed before changing it. Never delete files you do not recognize.",
+      "If local cleanup is allowed, review the categories selected under Temporary files before confirming. Check Downloads separately for important files.",
+      "Record available storage after approved changes and whether the original application can run."
+    ],
+    "escalate": "The drive remains full, reports a hardware warning, or cleanup requires removing managed data.",
+    "references": []
+  },
+  {
+    "id": "microphone-input",
+    "title": "Microphone is not detected by a meeting app",
+    "area": "Audio",
+    "summary": "Determine whether the microphone fails in Windows or only in one app.",
+    "tags": ["mic", "meeting", "sound", "input", "voice", "mute"],
+    "steps": [
+      "Check hardware mute and verify the intended headset is connected.",
+      "In Settings, open System and Sound. Choose the intended input and check whether the input level reacts.",
+      "In the approved meeting app, compare its selected microphone with the Windows input. If using a browser, check the site's microphone permission.",
+      "Leave broader privacy settings unchanged on managed devices. Record whether the problem affects all apps or just one."
+    ],
+    "escalate": "Windows cannot see the device, or permissions are controlled by organization policy.",
+    "references": []
+  },
+  {
+    "id": "update-pending",
+    "title": "Windows Update pending restart or reporting an error",
+    "area": "Updates",
+    "summary": "Capture the update failure and decide whether a scheduled restart is needed.",
+    "tags": ["restart", "reboot", "windows update", "kb", "patch", "error"],
+    "steps": [
+      "Open Settings and Windows Update. Record the error code, KB number if displayed, and whether Windows requests a restart.",
+      "Check available free disk space. Keep the device connected to approved power and network.",
+      "If the device is personal, save work before an approved restart. If it is managed, follow the existing maintenance window instead of overriding policy.",
+      "After restart, check update history and record whether the same error remains."
+    ],
+    "escalate": "An update repeatedly fails, a managed restart is blocked, or the device does not boot normally.",
+    "references": []
+  }
+]
